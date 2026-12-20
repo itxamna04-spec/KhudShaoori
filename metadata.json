@@ -1,0 +1,6 @@
+{
+  "name": "Khud Shaoori",
+  "description": "Women's safety and legal rights companion for Pakistan. Share live trip links with trusted contacts, access helplines, draft private harassment reports, and read 21 legal rights in English and Urdu.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
